@@ -1,0 +1,24 @@
+==================================
+       SYSTEM INFORMATION
+==================================
+Name: Aditya Bisht
+Roll Number: 2601010125
+Date: 05/12/2026
+
+CPU INFORMATION:
+CPU(s):                                  4
+Model name:                              AMD Ryzen 3 3250U with Radeon Graphics
+Core(s) per socket:                      2
+
+MEMORY INFORMATION:
+Total Memory: 2.8Gi
+Used Memory: 418Mi
+
+TOP 3 PROCESSES BY CPU:
+    PID COMMAND         %CPU
+   1052 ps               100
+   1047 sysinfo.sh      10.0
+      1 systemd          0.2
+
+==================================
+Report generated successfully.
